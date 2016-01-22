@@ -1,8 +1,1 @@
-Potential Positions:
-Chief Technical Officer
-Technical Director(s)
-Rendering engineer
-AI engineer
-Audio engineer
-Collision and physics engineer
-Tools (?)
+![](http://s12.postimg.org/noj5oiivx/Hive_Engine_Org_Chart.png)
