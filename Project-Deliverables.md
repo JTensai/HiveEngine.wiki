@@ -1,5 +1,5 @@
-[[People working on the project|Credits]]
+1. [[People working on the project|Credits]]
 
-[[Organization chart|Organization Chart]]
+2. [[Organization chart|Organization Chart]]
 
-[[Requirements Document|Requirements Document]]
+3. [[Requirements Document|Requirements Document]]
