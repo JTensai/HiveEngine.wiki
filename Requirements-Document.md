@@ -15,7 +15,7 @@
 
 ## Overall Description
 
-### System Interfaces
+### Internal Interfaces
 
 4.1.1 Data Manager: Responsible for reading XML files and creating the corresponding data structures in memory.
 
