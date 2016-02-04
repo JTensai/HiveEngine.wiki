@@ -1,0 +1,34 @@
+== 0. Introduction ==
+0.0. The Hive Engine project seeks to create a data driven game engine in C++.
+
+== 1. Purpose ==
+1.0. The purpose of this document is to establish the requirements to guild development of that engine.
+
+== 2. Definitions ==
+2.0. A game engine is the basic software for a video game, handing content management, rendering, input, and game logic. Some engines are used only for a single game, others can be used to make any type of game. 
+
+2.1. Modding a game means to edit and add existing game content in order to extend and add content to an already made game.
+
+== 3. Requirements & Semester Goals ==
+
+=== '''R0:''' Engine is composed of loosely coupled modular systems separated by interfaces ===
+: '''R0.0:''' Entity Component System
+:: '''R0.0.0:''' Engine design makes use of ECS paradigm to reduce duplicate code and increase modularity.
+:: '''R0.0.1:''' Object pools are used for each type of component to take advantage of contiguous memory.
+: '''R0.1:''' Particle Effect System
+: '''R0.2:''' Basic AI System
+: '''R0.3:''' GUI System
+: '''R0.4:''' Input System
+
+=== '''R1:''' Game Type ===
+: '''R1.0:''' Players control one entity from a fixed overhead camera.
+: '''R1.1:''' Players control entity using WASD movement.
+: '''R1.2:''' Players can cast abilities using the mouse buttons.
+: '''R1.3:''' Player has an inventory and can pick up and equip items that affect gameplay.
+: '''R1.4:''' Hostile entities attack the player and can drop items on death.
+
+=== '''R2:''' Data Driven ===
+: '''R2.0:''' Different games can be run without recompiling code.
+: '''R2.1:''' Game data is loaded from XML files.
+:: '''R2.1.0:''' Assets are referenced by filepath in the XML, then loaded dynamically as needed.
+: '''R2.2:''' Multiple tiers of XMLs (at least three) are used to enable users to separate game data from map-specific data.
