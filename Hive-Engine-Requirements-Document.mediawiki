@@ -11,7 +11,7 @@
 
 == 3. Requirements & Semester Goals ==
 
-=== '''R0:''' Engine is composed of loosely coupled modular systems separated by interfaces ===
+=== '''R0:''' Engine is composed of loosely coupled modular systems ===
 : '''R0.0:''' Entity Component System
 :: '''R0.0.0:''' Engine design makes use of ECS paradigm to reduce duplicate code and increase modularity.
 :: '''R0.0.1:''' Object pools are used for each type of component to take advantage of contiguous memory.
