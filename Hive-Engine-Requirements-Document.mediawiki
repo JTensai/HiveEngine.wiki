@@ -12,7 +12,7 @@
 
 == 3. Requirements & Semester Goals ==
 
-=== '''R0:''' Engine is composed of loosely coupled modular systems ===
+=== '''R0:''' Engine composed of loosely coupled modular systems ===
 : '''R0.0:''' Entity Component System
 :: '''R0.0.0:''' Object pools are used for each type of component to take advantage of contiguous memory.
 : '''R0.1:''' Particle Effect System
