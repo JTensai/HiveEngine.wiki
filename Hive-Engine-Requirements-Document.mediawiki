@@ -13,14 +13,13 @@
 
 === '''R0:''' Engine is composed of loosely coupled modular systems ===
 : '''R0.0:''' Entity Component System
-:: '''R0.0.0:''' Engine design makes use of ECS paradigm to reduce duplicate code and increase modularity.
-:: '''R0.0.1:''' Object pools are used for each type of component to take advantage of contiguous memory.
+:: '''R0.0.0:''' Object pools are used for each type of component to take advantage of contiguous memory.
 : '''R0.1:''' Particle Effect System
 : '''R0.2:''' Basic AI System
 : '''R0.3:''' GUI System
 : '''R0.4:''' Input System
 
-=== '''R1:''' Game Type ===
+=== '''R1:''' Established Game Type ===
 : '''R1.0:''' Players control one entity from a fixed overhead camera.
 : '''R1.1:''' Players control entity using WASD movement.
 : '''R1.2:''' Players can cast abilities using the mouse buttons.
