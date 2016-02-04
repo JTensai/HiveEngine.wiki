@@ -5,30 +5,41 @@
 1.0. The purpose of this document is to establish the requirements to guild development of that engine.
 
 == 2. Definitions ==
-;Game Engine
+;2.0 Game Engine
 : A game engine handles content management, rendering, input, networking, and game logic for a video game. Some engines are built to run only a single game, others can be built to be capable of running a wide variety of games. 
-;Asset
+;2.1 Asset
 : In the context of game development, an asset is media content used in a game. This could be pictures, models, animations, sounds, music, etc.
 
-== 3. Requirements & Semester Goals ==
+== 3. Requirements == 
+3.0. * Requirement for Semester Goal, ** Requirement for Minimum Viable Product and Semester Goal, + Wishlist Requirement
 
 === '''R0:''' Engine composed of loosely coupled modular systems ===
-: '''R0.0:''' Entity Component System
-:: '''R0.0.0:''' Object pools are used for each type of component to take advantage of contiguous memory.
-: '''R0.1:''' Particle Effect System
-: '''R0.2:''' Basic AI System
-: '''R0.3:''' GUI System
-: '''R0.4:''' Input System
+: '''R0.0:''' Entity Component System (**)
+:: '''R0.0.0:''' Object pools are used for each type of component to take advantage of contiguous memory. (**)
+: '''R0.1:''' Particle Effect System (*)
+:: '''R0.1.0:''' Ribbon particle trails (+)
+:: '''R0.1.1''' Mesh data type particles (+) 
+: '''R0.2:''' Basic AI System (**)
+: '''R0.3:''' GUI System (**)
+: '''R0.4:''' Input System (**)
+: '''R0.5:''' Audio System (*)
+: '''R0.6:''' Animation System (+)
+: '''R0.7:''' Physics System (+)
 
 === '''R1:''' Established Game Type ===
-: '''R1.0:''' Players control one entity from a fixed overhead camera.
-: '''R1.1:''' Players control entity using WASD movement.
-: '''R1.2:''' Players can cast abilities using the mouse buttons.
-: '''R1.3:''' Player has an inventory and can pick up and equip items that affect gameplay.
-: '''R1.4:''' Hostile entities attack the player and can drop items on death.
+: '''R1.0:''' Players control one entity from a fixed overhead camera. (**)
+:: '''R1.0.0:''' Can define camera parameters in data. (+)
+: '''R1.1:''' Players control entity using WASD movement. (**)
+:: '''R1.1.0:''' Can define movement control scheme in data. (+)
+: '''R1.2:''' Players can cast abilities using the mouse buttons. (**)
+:: '''R1.2.0:''' Can define ability control scheme in data. (+)
+: '''R1.3:''' Players have an inventory and can pick up and equip items that affect gameplay. (+)
+: '''R1.4:''' Enemies attack the player and can drop items on death. (+)
+: '''R1.5:''' Players and enemies have health systems, can die, and can deal damage to other units. (**)
+: '''R1.6:''' Players can play in several different dungeon style maps. (**)
 
 === '''R2:''' Data Driven ===
-: '''R2.0:''' Different games can be run without recompiling code.
-: '''R2.1:''' Game data is loaded from XML files.
-:: '''R2.1.0:''' Assets are referenced by filepath in the XML, then loaded dynamically as needed.
-: '''R2.2:''' Multiple tiers of XMLs (at least three) are used to enable users to separate game data from map-specific data.
+: '''R2.0:''' Different games can be run without recompiling code. (**)
+: '''R2.1:''' Game data is loaded from XML files. (**)
+:: '''R2.1.0:''' Assets are referenced by filepath in the XML, then loaded dynamically as needed. (**)
+: '''R2.2:''' Multiple tiers of XMLs (at least three) are used to enable users to separate game data from map-specific data. (**)
