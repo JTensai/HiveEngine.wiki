@@ -5,9 +5,10 @@
 1.0. The purpose of this document is to establish the requirements to guild development of that engine.
 
 == 2. Definitions ==
-2.0. A game engine is the basic software for a video game, handing content management, rendering, input, and game logic. Some engines are used only for a single game, others can be used to make any type of game. 
-
-2.1. Modding a game means to edit and add existing game content in order to extend and add content to an already made game.
+;Game Engine
+: A game engine handles content management, rendering, input, networking, and game logic for a video game. Some engines are built to run only a single game, others can be built to be capable of running a wide variety of games. 
+;Asset
+: In the context of game development, an asset is media content used in a game. This could be pictures, models, animations, sounds, music, etc.
 
 == 3. Requirements & Semester Goals ==
 
