@@ -11,7 +11,7 @@ The purpose of this document is to establish the requirements to guild developme
 : In the context of game development, an asset is media content used in a game. This could be pictures, models, animations, sounds, music, etc.
 
 == Requirements == 
-*Requirement for Semester Goal, ** Requirement for Minimum Viable Product and Semester Goal, + Wishlist Requirement
+(* Requirement for Semester Goal, ** Requirement for Minimum Viable Product and Semester Goal, + Wishlist Requirement)
 
 === '''R0:''' Engine composed of loosely coupled modular systems ===
 : '''R0.0:''' Entity Component System (**)
