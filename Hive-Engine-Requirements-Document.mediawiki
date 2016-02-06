@@ -1,17 +1,17 @@
-== 0. Introduction ==
-0.0. The Hive Engine project seeks to create a data driven game engine in C++.
+== Introduction ==
+The Hive Engine project seeks to create a data driven game engine in C++.
 
-== 1. Purpose ==
-1.0. The purpose of this document is to establish the requirements to guild development of that engine.
+== Purpose ==
+The purpose of this document is to establish the requirements to guild development of that engine.
 
-== 2. Definitions ==
-;2.0 Game Engine
+== Definitions ==
+;Game Engine
 : A game engine handles content management, rendering, input, networking, and game logic for a video game. Some engines are built to run only a single game, others can be built to be capable of running a wide variety of games. 
-;2.1 Asset
+;Asset
 : In the context of game development, an asset is media content used in a game. This could be pictures, models, animations, sounds, music, etc.
 
-== 3. Requirements == 
-3.0. * Requirement for Semester Goal, ** Requirement for Minimum Viable Product and Semester Goal, + Wishlist Requirement
+== Requirements == 
+*Requirement for Semester Goal, ** Requirement for Minimum Viable Product and Semester Goal, + Wishlist Requirement
 
 === '''R0:''' Engine composed of loosely coupled modular systems ===
 : '''R0.0:''' Entity Component System (**)
