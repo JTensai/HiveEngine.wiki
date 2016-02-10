@@ -1,0 +1,28 @@
+== Introduction ==
+
+== Purpose ==
+
+== Hive Engine Design ==
+
+=== Components ===
+
+==== Particle System Component ====
+
+===== Overview =====
+: A '''particle system component''' is attached to an entity. A particle system is a container for particle emitters. 
+:: A '''particle emitter''' creates and manages a collection of particles. A particle emitter contains variables required for every particle emitter:
+::: '''Emitter Name''' (string): literal name of the emitter (default: "ParticleEmitter"),
+::: '''Emitter Local Origin''' (vector3): emitter center location and default spawn point of new particles (default: [0,0,0]),
+::: '''Use Local Space''' (bool): whether or not the particles are simulated local to the emitter, or in world space (default: false),
+::: '''Emitter Duration''' (float): How long (in seconds) the emitter spawns particles (default: 1.0),
+::: '''Looping''' (bool): whether the emitter should run through it's duration infinitely or only a single time (default: false),
+::: '''Emitter Delay''' (float): How long (in seconds) the emitter delays spawning particles from the creation of the particle system (default: 0.0).
+:: A particle emitter can also have any combination of optional '''modules''' that affect the location, scale, rotation, and/or color of the particles contained within an emitter. Available modules are:
+::: '''Spawn''': 
+::: '''Lifetime''':
+::: '''Initial Size''':
+::: '''Size over Life''':
+::: '''Color Over Life''':
+::: '''Initial Rotation''':
+::: '''Initial Rotation Rate''':
+::: '''Initial Velocity''':
