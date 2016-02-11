@@ -2,7 +2,7 @@
 The Hive Engine project seeks to create a data driven game engine in C++.
 
 == Purpose ==
-The purpose of this document is to establish the requirements to guild development of that engine.
+The purpose of this document is to establish the requirements to guide development of that engine.
 
 == Definitions ==
 ;Game Engine
