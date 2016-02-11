@@ -44,6 +44,9 @@ The purpose of this document is to put forth the specifications of how to implem
 ==== AI Component ====
 : The AI Component is responsible for any entity movement or ability use that does not originate from the player.
 : The AI Component uses it's entity's other components to interact with the entity as a player would.
+: '''Perception''' (R0.2.1): can perceive enemy units and
+: '''Variables:'''
+:::: EnemyTarget: the target to attack
 
 ==== Behavior Component ====
 : The Behavior Component is responsible for tracking and updating the behaviors on a unit, and the interaction of those behaviors with the unit's other components.
