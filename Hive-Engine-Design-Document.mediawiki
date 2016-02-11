@@ -7,16 +7,48 @@ The purpose of this document is to put forth the specifications of how to implem
 == Hive Engine Design ==
 
 === Systems ===
+==== Game ====
+: The Game class provides a structure for the rest of the program to attach to. It establishes a game loop and provides functions that are called during initialization, loading, the update loop, draw loop, and closing.
+
 ==== Component Manager ====
-===== Overview =====
-: The '''Component Manager''' is the driving force behind the '''Entity Component System''', it keeps track of all the components and updates/draws them.
+: The '''Component Manager''' is the driving force behind the '''Entity Component System''', it keeps track of all the components and updates/draws them during the game loop.
+===== Data Structure =====
+: The component manager stores collections of each type of component in their own '''object pools'''. An object pool is generic data structure with a limited size array of the type of data it will be storing. It also maintains an array of booleans indicating which indexes in the data array are currently in use and which are not.
+: Because the components are stored in object pools iterating over all components of each type is fast and cache-friendly.
+
+==== Data Manager ====
+: The '''Data Manager''' is responsible for loading game data from XML files, organizing it, and exposing that data to the rest of the program. There are several types of data the data manager manages including the parameters for Abilities, Actors, Behaviors, Effects, Units, Validators, Shaders, Textures, Models, and Sounds. Each of these different types of data will need to be stored separately from each other. Within the XML files there are links between various types of data using only an ID string. This means the data manager needs to be able to quickly grab any of these types of data quickly, while making it possible to get a piece of data by its ID.
+===== Data Structure =====
+: The various types of data are each being stored in a data structure called a '''Data Collection'''.
+: A Data Collection stores the data in a vector, but also maintains an unordered map linking IDs to indexes in the vector.
+
+==== Input Manager ====
+: The '''Input Manager''' provides a single unified interface for the other systems to access player input. It is also necessary that the some systems have the ability to consume input, for example if a player clicks in a UI element, that click should not also interact with the game world beneath the UI element.
+
+==== UI Manager ====
+: The UI Manager deals with everything UI. Anything that is drawn in screen space is handled by the UI manager. It provides a framework to define windows, buttons, text/image output, and various formatting parameters for those elements.
 
 === Components ===
 
-==== Particle System Component ====
+==== Ability Component ====
+: The Ability Component maintains the state of a unit's abilities (e.g. their cooldown, charges, etc.). It is also through the ability component that movement and ability effects are triggered.
 
-===== Overview =====
-: A '''particle system component''' is attached to an entity. A particle system is a container for particle emitters. 
+==== Actor ====
+: An Actor handles everything about an entity's rendering and location in the game world except those for particle effect systems for which it creates a component to handle them.
+: The actor has an message system whereby other components inform the actor of events significant to the actor's rendering (e.g. events that might prompt an animation from the actor, events to create other actors, events to destroy itself).
+
+==== AI Component ====
+: The AI Component is responsible for any entity movement or ability use that does not originate from the player.
+: The AI Component uses it's entity's other components to interact with the entity as a player would.
+
+==== Behavior Component ====
+: The Behavior Component is responsible for tracking and updating the behaviors on a unit, and the interaction of those behaviors with the unit's other components.
+
+==== Movement Component ====
+: The Movement Component handles all movement of entities. It is responsible to calculate pathfinding and enforce collision. In the case of the player's unit, it receives direct player input through the PlayerInputComponent. For other units movement input is received via the Ability Component.
+
+==== Particle System Component ====
+: A particle system component is attached to an entity. A particle system is a container for particle emitters. 
 :: A '''particle emitter''' creates and manages a collection of particles. A particle emitter contains sub sections containing variables required for every particle emitter:
 ::: '''Base Variables''':
 :::: '''Emitter Name''' (string): literal name of the emitter (default: "ParticleEmitter"),
@@ -39,4 +71,11 @@ The purpose of this document is to put forth the specifications of how to implem
 ::: '''Initial Velocity''':
 ::: '''SubImage Index''':
 
+==== Player Input Component ====
+: The player input component is responsible for handling all input data from the player in relation to a specific entity. This includes the movement and ability usage of the player's unit.
+
 ==== Physics Component ====
+: The Physics Component is responsible for moving actors in response to forces in a believable way.
+
+==== Vitals Component ====
+: The Vitals Component tracks and maintains things like hp, mana, regen, and attributes of the entity. It is responsible for cleaning up an entity on death.
