@@ -23,7 +23,11 @@ The purpose of this document is to put forth the specifications of how to implem
 : A Data Collection stores the data in a vector, but also maintains an unordered map linking IDs to indexes in the vector.
 
 ==== Input Manager ====
-: The '''Input Manager''' provides a single unified interface for the other systems to access player input. It is also necessary that the some systems have the ability to consume input, for example if a player clicks in a UI element, that click should not also interact with the game world beneath the UI element.
+: The '''Input Manager''' (R0.4) provides a single unified interface for the other systems to access player input. It is also necessary that the some systems have the ability to consume input, for example if a player clicks in a UI element, that click should not also interact with the game world beneath the UI element.
+:: '''Functions'''
+:::isKeyDown(int key): checks to see if the given key is pressed down
+:::isMouseDown(int button): checks to see if the given mouse button is down
+:::getMousePosition(): returns the position of the mouse
 
 ==== UI Manager ====
 : The UI Manager deals with everything UI. Anything that is drawn in screen space is handled by the UI manager. It provides a framework to define windows, buttons, text/image output, and various formatting parameters for those elements.
@@ -45,7 +49,27 @@ The purpose of this document is to put forth the specifications of how to implem
 : The Behavior Component is responsible for tracking and updating the behaviors on a unit, and the interaction of those behaviors with the unit's other components.
 
 ==== Movement Component ====
-: The Movement Component handles all movement of entities. It is responsible to calculate pathfinding and enforce collision. In the case of the player's unit, it receives direct player input through the PlayerInputComponent. For other units movement input is received via the Ability Component.
+: The Movement Component handles all movement of entities. It is responsible to calculate pathfinding (R0.2.0) and enforce collision. In the case of the player's unit, it receives direct player input through the PlayerInputComponent. For other units movement input is received via the Ability Component.
+: '''Variables:'''
+:: Graph: a directed graph used for A*
+:::: getConnections(fromNode): Returns an array of Connections outgoing from the given node
+:::: Connection:
+:::::: Variables:
+:::::::: cost
+:::::::: getFromNode
+:::::::: getToNode
+:::::: Functions:
+:::::::: getCost(): returns the non-negative cost of the connection
+:::::::: getFromNode(): returns the node that this connection came from
+:::::::: getToNode(): returns the node that this connection leads to
+:::: Heuristic:
+:::::: Variables:
+:::::::: goalNode
+:::::: Functions:
+:::::::: estimate(node): generates an estimated cost to reach the stored goal from the given node
+: '''Functions'''
+:: generateGraph(): creates the navigation mesh for the map and stores it in the graph variable
+:: findPath(graph,start,end,heuristic): returns and array of connection objects that represents a path from the start node to the end node
 
 ==== Particle System Component ====
 : A particle system component is attached to an entity. A particle system is a container for particle emitters. 
