@@ -27,6 +27,7 @@ The purpose of this document is to establish the requirements to guide developme
 : '''R0.2:''' Basic AI System (**)
 :: '''R0.2.0:''' A* algorithm is used for path finding (**)
 :: '''R0.2.1:''' Perception (can it see the target/is it in range) (**)
+:: '''R0.2.2:''' Create navigation mesh for any map (**)
 : '''R0.3:''' GUI System (**)
 :: '''R0.3.0:''' Draw text the screen (**)
 : '''R0.4:''' Input System (**)
