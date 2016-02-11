@@ -6,6 +6,11 @@ The purpose of this document is to put forth the specifications of how to implem
 
 == Hive Engine Design ==
 
+=== Systems ===
+==== Component Manager ====
+===== Overview =====
+: The '''Component Manager''' is the driving force behind the '''Entity Component System''', it keeps track of all the components and updates/draws them.
+
 === Components ===
 
 ==== Particle System Component ====
@@ -34,4 +39,4 @@ The purpose of this document is to put forth the specifications of how to implem
 ::: '''Initial Velocity''':
 ::: '''SubImage Index''':
 
-=== Physics System Component ===
+==== Physics Component ====
