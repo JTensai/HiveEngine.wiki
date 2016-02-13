@@ -84,18 +84,28 @@ The purpose of this document is to put forth the specifications of how to implem
 :::: '''Emitter Duration''' (float): How long (in seconds) the emitter spawns particles (default: 1.0),
 :::: '''Looping''' (bool): whether the emitter should run through it's duration infinitely or only a single time (default: false),
 :::: '''Emitter Delay''' (float): How long (in seconds) the emitter delays spawning particles from the creation of the particle system (default: 0.0).
+:::: '''Lifetime''' (vector2): User supplies a min and a max value, and each particle in the emitter is randomly assigned an amount in time (in seconds) between the two value (inclusive) that the particles will stay alive (default: [1.0,1.0]). 
+:::: '''Initial Size''' (vector2): Initial size given to each particle as spawn, user supplies an x and y value (default: [1.0,1.0]),
+:::: '''Initial Velocity''' (vector 3): Specifies the velocity in 3 space assigned to each particle at spawn. On each update, each particle's position is updated according to the assigned initial velocity (default: [0.0,0.0,0.0]).
+::: '''Spawn''': The spawn module is responsible for creating particles for simulation, either at a constant rate, or in a burst at the beginning of each loop of the emitter. Spawn has the following options:
+::::'''Constant Rate''' (int): Amount of particles to spawn each second during the emitter's lifetime (default: 10),
+::::'''Burst''' (int): Amount of particles to spawn at the beginning of each emitter loop (default: 0).
 ::: '''Sub UV''':
 :::: '''Sub Images Horizontal''' (int): number of horizontal sub UV images in the texture (default: 1),
-:::: '''Sub Images Vertical''' (int): number of vertical sub UV images in the texture (default: 2).
+:::: '''Sub Images Vertical''' (int): number of vertical sub UV images in the texture (default: 1).
 :: A particle emitter can also have any combination of optional '''modules''' that affect the location, scale, rotation, and/or color of the particles contained within an emitter ('''R0.1.1'''). Available modules are:
-::: '''Spawn''': 
-::: '''Lifetime''':
-::: '''Initial Size''':
-::: '''Size over Life''':
-::: '''Color Over Life''':
-::: '''Initial Rotation''':
-::: '''Initial Rotation Rate''':
-::: '''Initial Velocity''':
+::: '''Size over Life''': Size multiplier applied to the start size of the particle interpolated over the particle's lifetime, with the following variables:
+:::: '''Beginning''' (float): Multiplier to apply to the particle base size at relative life=0 (default: 1.0).
+:::: '''End''' (float): Multiplier to apply to the particle base size at relative life=1 (default: 1.0).
+::: '''Color Over Life''': Color (with alpha) assigned to the particle interpolated over the particle's lifetime, with the following variables:
+:::: '''Beginning''' (vector4): Color (with alpha) assigned to the particle at relative life=0 (default: [1.0,1.0,1.0,1.0]).
+:::: '''End''' (vector4): Color (with alpha) assigned to the particle at relative life=1 (default: [1.0,1.0,1.0,1.0]).
+::: '''Initial Rotation''': User supplies two values and particles are randomly assigned an initial rotation (in degrees) at birth between the two values (inclusive), with the following variables:
+:::: '''Min''' (float): Minimum initial rotation that can be applied to a particle at spawn (default: 0.0).
+:::: '''Max''' (float): Maximum initial rotation that can be applied to a particle at spawn (default: 0.0).
+::: '''Initial Rotation Rate''': Incremental rotation amount (in degrees) added to the particle's rotation amount at each update (according to time), with the following variables:
+:::: '''Min''' (float): Minimum rotation amount that can be applied to a particle on update (default: 0.0).
+:::: '''Max''' (float): Maximum rotation amount that can be applied to a particle on update (default: 0.0).
 ::: '''SubImage Index''' ('''R0.1.4:'''):
 
 ==== Player Input Component ====
