@@ -6,45 +6,48 @@ The purpose of this document is to put forth the specifications of how to implem
 
 == Hive Engine Design ==
 
-=== Systems ===
+=== Systems ('''R0''') ===
 ==== Game ====
 : The Game class provides a structure for the rest of the program to attach to. It establishes a game loop and provides functions that are called during initialization, loading, the update loop, draw loop, and closing.
 
-==== Component Manager ====
+==== Component Manager ('''R0.0''') ====
 : The '''Component Manager''' is the driving force behind the '''Entity Component System''', it keeps track of all the components and updates/draws them during the game loop.
 ===== Data Structure =====
 : The component manager stores collections of each type of component in their own '''object pools'''. An object pool is generic data structure with a limited size array of the type of data it will be storing. It also maintains an array of booleans indicating which indexes in the data array are currently in use and which are not.
 : Because the components are stored in object pools iterating over all components of each type is fast and cache-friendly.
 
-==== Data Manager ====
+==== Data Manager ('''R2, R2.0, R2.1, R2.1.0, R2D2''') ====
 : The '''Data Manager''' is responsible for loading game data from XML files, organizing it, and exposing that data to the rest of the program. There are several types of data the data manager manages including the parameters for Abilities, Actors, Behaviors, Effects, Units, Validators, Shaders, Textures, Models, and Sounds. Each of these different types of data will need to be stored separately from each other. Within the XML files there are links between various types of data using only an ID string. This means the data manager needs to be able to quickly grab any of these types of data quickly, while making it possible to get a piece of data by its ID.
 ===== Data Structure =====
 : The various types of data are each being stored in a data structure called a '''Data Collection'''.
 : A Data Collection stores the data in a vector, but also maintains an unordered map linking IDs to indexes in the vector.
 
 ==== Input Manager ====
-: The '''Input Manager''' (R0.4) provides a single unified interface for the other systems to access player input. It is also necessary that the some systems have the ability to consume input, for example if a player clicks in a UI element, that click should not also interact with the game world beneath the UI element.
+: The '''Input Manager''' ('''R0.4''') provides a single unified interface for the other systems to access player input. It is also necessary that the some systems have the ability to consume input, for example if a player clicks in a UI element, that click should not also interact with the game world beneath the UI element.
 :: '''Functions'''
 :::isKeyDown(int key): checks to see if the given key is pressed down
 :::isMouseDown(int button): checks to see if the given mouse button is down
 :::getMousePosition(): returns the position of the mouse
 
-==== UI Manager ====
-: The UI Manager deals with everything UI. Anything that is drawn in screen space is handled by the UI manager. It provides a framework to define windows, buttons, text/image output, and various formatting parameters for those elements.
+==== UI Manager ('''R0.3''') ====
+: The UI Manager deals with everything UI. Anything that is drawn in screen space is handled by the UI manager. It provides a framework to define windows, buttons, text/image output, and various formatting parameters for those elements. ('''R0.3.0''')
+
+==== Audio Manager ('''R0.5''') ====
+: The Audio Manager deals with all sound elements in the game. Any sound that occurs in the game will run through this system.
 
 === Components ===
 
 ==== Ability Component ====
 : The Ability Component maintains the state of a unit's abilities (e.g. their cooldown, charges, etc.). It is also through the ability component that movement and ability effects are triggered.
 
-==== Actor ====
+==== Actor ('''R0.6''') ====
 : An Actor handles everything about an entity's rendering and location in the game world except those for particle effect systems for which it creates a component to handle them.
 : The actor has an message system whereby other components inform the actor of events significant to the actor's rendering (e.g. events that might prompt an animation from the actor, events to create other actors, events to destroy itself).
 
-==== AI Component ====
+==== AI Component ('''R0.2''') ====
 : The AI Component is responsible for any entity movement or ability use that does not originate from the player.
 : The AI Component uses it's entity's other components to interact with the entity as a player would.
-: '''Perception''' (R0.2.1): can perceive enemy units and
+: '''Perception''' ('''R0.2.1'''): can perceive enemy units and
 : '''Variables:'''
 :::: EnemyTarget: the target to attack
 
@@ -52,9 +55,9 @@ The purpose of this document is to put forth the specifications of how to implem
 : The Behavior Component is responsible for tracking and updating the behaviors on a unit, and the interaction of those behaviors with the unit's other components.
 
 ==== Movement Component ====
-: The Movement Component handles all movement of entities. It is responsible to calculate pathfinding (R0.2.0) and enforce collision. In the case of the player's unit, it receives direct player input through the PlayerInputComponent. For other units movement input is received via the Ability Component.
+: The Movement Component handles all movement of entities. It is responsible to calculate pathfinding ('''R0.2.0''') and enforce collision. In the case of the player's unit, it receives direct player input through the PlayerInputComponent. For other units movement input is received via the Ability Component.
 : '''Variables:'''
-:: Graph: a directed graph used for A*
+:: Graph: a directed graph used for A* ('''R0.2.2''')
 :::: getConnections(fromNode): Returns an array of Connections outgoing from the given node
 :::: Connection:
 :::::: Variables:
@@ -118,7 +121,7 @@ The purpose of this document is to put forth the specifications of how to implem
 ::: '''update(float deltaTime)''': Call on the particle system component to update each of the particles in each of the emitter within the particle system.
 ::: '''render()''': Render each of the particles in each of the emitters within the particle system.
 
-==== Player Input Component ====
+==== Player Input Component ('''R0.4''') ====
 : The player input component is responsible for handling all input data from the player in relation to a specific entity. This includes the movement and ability usage of the player's unit.
 
 ==== Physics Component ====
@@ -126,3 +129,20 @@ The purpose of this document is to put forth the specifications of how to implem
 
 ==== Vitals Component ====
 : The Vitals Component tracks and maintains things like hp, mana, regen, and attributes of the entity. It is responsible for cleaning up an entity on death.
+
+== Established Game Type ('''R1''') ==
+
+=== Camera ('''R1.0''') ===
+: Camera is fixed with the character centered on the screen.
+
+=== Player Movement ('''R1.1''') ===
+: Player able to move in the game world using WASD keys to move in a 2D direction on the playing field.
+
+=== Player Actions ('''R1.2''') ===
+: Player can use the two mouse buttons (left and right) to use abilities directed towards the position of the mouse.
+
+=== Combat System ('''R1.5''') ===
+: Player and enemies have health systems, can die, and deal damage.
+
+=== Multiple Playable Maps ('''R1.6''') ===
+: Players can play in several different dungeon style maps.
