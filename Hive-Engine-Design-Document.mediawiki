@@ -2,7 +2,7 @@
 The Hive Engine project seeks to create a data driven game engine in C++.
 
 == Purpose ==
-The purpose of this document is to put forth the specifications of how to implement the requirements of the project. It will describe the data structures and interplay of each main function of the code.
+The purpose of this document is to put forth the specifications of how to implement the semester goal requirements of the project. It will describe the data structures and interplay of each main function of the code. Requirement in the Requirements Document marked with a (+) may not be detailed in this document, until the semester goal has been achieved.
 
 == Hive Engine Design ==
 
@@ -74,9 +74,9 @@ The purpose of this document is to put forth the specifications of how to implem
 :: generateGraph(): creates the navigation mesh for the map and stores it in the graph variable
 :: findPath(graph,start,end,heuristic): returns and array of connection objects that represents a path from the start node to the end node
 
-==== Particle System Component ====
-: A particle system component is attached to an entity. A particle system is a container for particle emitters. 
-:: A '''particle emitter''' creates and manages a collection of particles. A particle emitter contains sub sections containing variables required for every particle emitter:
+==== Particle System Component ('''R0.1''') ====
+: A particle system component is attached to an entity. A particle system is a container for particle emitters ('''R0.1.0'''). 
+:: A '''particle emitter''' creates and manages a collection of '''particle''' objects that have location, rotation, scale, and color ('''R0.1.1'''), and have camera facing quads rendered according to those parameters ('''R0.1.3:'''). A particle emitter contains sub sections containing variables required for every particle emitter:
 ::: '''Base Variables''':
 :::: '''Emitter Name''' (string): literal name of the emitter (default: "ParticleEmitter"),
 :::: '''Emitter Local Origin''' (vector3): emitter center location and default spawn point of new particles (default: [0,0,0]),
@@ -87,7 +87,7 @@ The purpose of this document is to put forth the specifications of how to implem
 ::: '''Sub UV''':
 :::: '''Sub Images Horizontal''' (int): number of horizontal sub UV images in the texture (default: 1),
 :::: '''Sub Images Vertical''' (int): number of vertical sub UV images in the texture (default: 2).
-:: A particle emitter can also have any combination of optional '''modules''' that affect the location, scale, rotation, and/or color of the particles contained within an emitter. Available modules are:
+:: A particle emitter can also have any combination of optional '''modules''' that affect the location, scale, rotation, and/or color of the particles contained within an emitter ('''R0.1.1'''). Available modules are:
 ::: '''Spawn''': 
 ::: '''Lifetime''':
 ::: '''Initial Size''':
@@ -96,7 +96,7 @@ The purpose of this document is to put forth the specifications of how to implem
 ::: '''Initial Rotation''':
 ::: '''Initial Rotation Rate''':
 ::: '''Initial Velocity''':
-::: '''SubImage Index''':
+::: '''SubImage Index''' ('''R0.1.4:'''):
 
 ==== Player Input Component ====
 : The player input component is responsible for handling all input data from the player in relation to a specific entity. This includes the movement and ability usage of the player's unit.
