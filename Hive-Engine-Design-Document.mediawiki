@@ -93,6 +93,7 @@ The purpose of this document is to put forth the specifications of how to implem
 ::: '''Sub UV''':
 :::: '''Sub Images Horizontal''' (int): number of horizontal sub UV images in the texture (default: 1),
 :::: '''Sub Images Vertical''' (int): number of vertical sub UV images in the texture (default: 1).
+
 :: A particle emitter can also have any combination of optional '''modules''' that affect the location, scale, rotation, and/or color of the particles contained within an emitter ('''R0.1.1'''). Available modules are:
 ::: '''Size over Life''': Size multiplier applied to the start size of the particle interpolated over the particle's lifetime, with the following variables:
 :::: '''Beginning''' (float): Multiplier to apply to the particle base size at relative life=0 (default: 1.0).
@@ -112,6 +113,10 @@ The purpose of this document is to put forth the specifications of how to implem
 ::: '''SubImage Index Random''': Specifies the subimage index randomly assigned to each particle in the emitter given the following variables:
 :::: '''Min''' (int): Minimum subimage index that can be applied to a particle at spawn (default: 0).
 :::: '''Max''' (int): Maximum subimage index that can be applied to a particle at spawn (default: 0).
+
+:: A particle system component only has two interactions (public function calls) available to outside systems:
+::: '''update(float deltaTime)''': Call on the particle system component to update each of the particles in each of the emitter within the particle system.
+::: '''render()''': Render each of the particles in each of the emitters within the particle system.
 
 ==== Player Input Component ====
 : The player input component is responsible for handling all input data from the player in relation to a specific entity. This includes the movement and ability usage of the player's unit.
