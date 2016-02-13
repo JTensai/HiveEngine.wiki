@@ -106,7 +106,12 @@ The purpose of this document is to put forth the specifications of how to implem
 ::: '''Initial Rotation Rate''': Incremental rotation amount (in degrees) added to the particle's rotation amount at each update (according to time), with the following variables:
 :::: '''Min''' (float): Minimum rotation amount that can be applied to a particle on update (default: 0.0).
 :::: '''Max''' (float): Maximum rotation amount that can be applied to a particle on update (default: 0.0).
-::: '''SubImage Index''' ('''R0.1.4:'''):
+::: '''SubImage Index Over Life''' ('''R0.1.4:'''): Specifies the sumimage index applied to each particle in the emitter interpolated over the particle's relative lifetime with the following variables:
+:::: '''Beginning''' (int): index assigned to the particle at relative life=0 (default: 0).
+:::: '''End''' (int): index assigned to the particle at relative life=1 (default: 0).
+::: '''SubImage Index Random''': Specifies the subimage index randomly assigned to each particle in the emitter given the following variables:
+:::: '''Min''' (int): Minimum subimage index that can be applied to a particle at spawn (default: 0).
+:::: '''Max''' (int): Maximum subimage index that can be applied to a particle at spawn (default: 0).
 
 ==== Player Input Component ====
 : The player input component is responsible for handling all input data from the player in relation to a specific entity. This includes the movement and ability usage of the player's unit.
