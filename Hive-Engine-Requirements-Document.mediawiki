@@ -18,7 +18,7 @@ The purpose of this document is to establish the requirements to guide developme
 :: '''R0.0.0:''' Object pools are used for each type of component to take advantage of contiguous memory. (**)
 : '''R0.1:''' Particle Effect System (**)
 :: '''R0.1.0:''' Simulate several emitters within a particle system. (**)
-:: '''R0.1.1:''' Particles have position, orientation, and scale that changes over time. (**)
+:: '''R0.1.1:''' Particles have position, orientation, scale, and color that can changes over time. (**)
 :: '''R0.1.2:''' Render camera facing quads on top of particles. (**)
 :: '''R0.1.3:''' Render locked orientation quads on top of particles. (**)
 :: '''R0.1.4:''' Play flipbook animations over rendered quads. (*)
