@@ -7,7 +7,7 @@ In testing the Hive engine we plan to use unit and regression testing as much as
 
 [[DataCollection Tests]]
 
-[[Map Tests]] '''(R1.6)'''
+[[Map Tests]]
 
 [[Quadtree Tests]]
 
@@ -34,7 +34,7 @@ In testing the Hive engine we plan to use unit and regression testing as much as
 
 [[AudioManager Tests]] '''(R0.5)'''
 
-[[MapManager Tests]]  '''(R1.6)'''
+[[MapManager Tests]]
 
 === Integration Tests ===
 [[XML to Data Tests]]
