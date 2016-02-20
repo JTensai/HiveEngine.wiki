@@ -7,6 +7,8 @@ In testing the Hive engine we plan to use unit and regression testing as much as
 
 [[DataCollection Tests]]
 
+[[Map Tests]]
+
 [[Component Tests]]
 
 : [[AbilityComponent Tests]]
@@ -30,12 +32,16 @@ In testing the Hive engine we plan to use unit and regression testing as much as
 
 [[AudioManager Tests]]
 
+[[MapManager Tests]]
+
 === Integration Tests ===
 [[XML to Data Tests]]
 
 [[Data to Component Tests]]
 
 [[Input to Component Tests]]
+
+[[Component to Map tests]]
 
 [[Data to UI Tests]]
 
