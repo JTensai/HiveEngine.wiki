@@ -1,1 +1,7 @@
 # Create navigation mesh from map (R0.2.2)
+## Consists of graph which holds a collection of nodes and their connections
+# Completion of A* algorithm
+## Test that shortest path is correct with "solvable" route
+## Test for shortest path with impossible route
+# AI can perceive an enemy that enters a certain radius
+# AI pursues enemy until dead or out of range
