@@ -1,0 +1,9 @@
+# Correctly compares ability cost and refuses to fire abilities if the cost cannot be paid.
+# Ability cooldowns, charge regen, and charge cooldown correctly update.
+# Ability use correctly goes through the stages: idle->approach->cast->channel
+# Cast state launches EffectInitial only after cast time finishes.
+# Cast state returns to idle state if no channel duration is specified.
+# Channel state launches EffectPeriodic only after each period duration has expired.
+# Channel state launches EffectExpire only after the entire channel duration has expired.
+# Channel state launches EffectFinal before changing states.
+# Handles exceptions thrown by EffectManager.
