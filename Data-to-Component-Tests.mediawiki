@@ -1,0 +1,4 @@
+# ComponentManager makes correctly makes calls to DataManager when creating entities
+# Components of entities created by the ComponentManager correctly reflect the data that was sent
+# ComponentManager fails gracefully when receiving invalid output from DataManager.
+# ComponentManager appropriately handles exceptions thrown by DataManager.
