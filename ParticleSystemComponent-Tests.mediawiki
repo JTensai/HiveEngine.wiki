@@ -1,4 +1,3 @@
-== Automated Unit Tests ==
 # Invalid Input Data Test: the test will the component to throw an error if an of the following conditions are not met:
 ## Emitter name must contain at least one character (cannot be blank)
 ## Emitter Duration cannot be a negative value
