@@ -1,0 +1,5 @@
+# Fails gracefully when DataManager returns invalid data.
+# Appropriately handles exceptions thrown by DataManager.
+# Correctly registers listeners to appropriate components
+# Child actors die when parents die, unless explicitly separated.
+# Correctly constructs and executes events, conditions, and actions specified in data.
