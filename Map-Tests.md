@@ -1,0 +1,1 @@
+# Throws an appropriate exception if dimensions are invalid.
