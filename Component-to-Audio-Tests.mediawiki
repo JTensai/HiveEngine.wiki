@@ -1,0 +1,1 @@
+# Actor component interacts with Audio manager: Verify that Audio manager receives command to play audio from the Actor component and plays the audio (must be tested manually).
