@@ -1,0 +1,9 @@
+# Behaviors fire their initial effect when they are created
+# Behaviors fire their periodic effect each time the given period takes place
+# Behaviors fire their final effect when they are removed
+# Behaviors fire their expire effect when they time out
+# Behaviors duration correctly decrements as time passes, firing periodic effects when appropriate and time out when their duration reaches zero
+# Behaviors can be applied
+# Behaviors can be removed
+# Behaviors can be stacked
+# Behaviors can be retrieved
