@@ -1,0 +1,5 @@
+# Able to retrieve all the data needed for construction of UI Elements
+# Correctly handles construction and destruction of UI Elements
+# Accurately tracks each UI Element
+# Successfully calls update and draw on each UI Element being tracked
+# Throws an exception if one of the UI Elements cannot be updated
