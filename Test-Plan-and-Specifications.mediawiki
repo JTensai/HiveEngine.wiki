@@ -26,13 +26,13 @@ In testing the Hive engine we plan to use unit and regression testing as much as
 
 [[DataManager Tests]]
 
-[[ComponentManager Tests]]
+[[ComponentManager Tests]] '''(R0.0)'''
 
 [[InputManager Tests]] '''(R0.4)'''
 
 [[UIManager Tests]] '''(R0.3)'''
 
-[[AudioManager Tests]]
+[[AudioManager Tests]] '''(R0.5)'''
 
 [[MapManager Tests]]  '''(R1.6)'''
 
