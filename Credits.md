@@ -4,6 +4,3 @@
 * Jordan Taylor
 * Wyatt Earnshaw
 * Jansen McQuivey
-
-###Collaborators
-* 
