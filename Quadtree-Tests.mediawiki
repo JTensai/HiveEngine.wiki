@@ -1,0 +1,5 @@
+# Returns root when instantiated
+# Returns null when not instantiated
+# Leaf nodes have no more than the predefined maximum number of elements present
+# Non-leaf nodes do not contain elements, only other nodes
+
