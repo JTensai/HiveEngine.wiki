@@ -1,2 +1,3 @@
 # DataManager calls appropriate functions in XMLImporter
 # DataManager can fail gracefully if XMLImporter returns invalid data.
+# DataManager appropriately handles exceptions thrown by XMLImporter.
