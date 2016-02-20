@@ -1,0 +1,4 @@
+# Catches errors from invalid file names
+# Fails gracefully when DataManager returns invalid data
+# Loads valid maps
+# Displays valid maps (must be verified manually)
