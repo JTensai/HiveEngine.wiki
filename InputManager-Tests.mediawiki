@@ -1,2 +1,3 @@
 # Ignores invalid input
 # Appropriately handles multiple inputs per update loop
+# Gracefully handles lack of input devices, such as keyboard or mouse, connected to the computer
