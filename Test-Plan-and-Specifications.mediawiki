@@ -9,6 +9,8 @@ In testing the Hive engine we plan to use unit and regression testing as much as
 
 [[Map Tests]]
 
+[[Quadtree Tests]]
+
 [[Component Tests]]
 
 : [[AbilityComponent Tests]]
