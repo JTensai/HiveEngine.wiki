@@ -1,0 +1,31 @@
+== Introduction ==
+In testing the Hive engine we plan to use unit and regression testing as much as possible. This can be applied to individual components of the system as well as the integration of components. Testing the fully integrated system will have to be done manually.
+
+== Tests ==
+=== Data Structure Tests ===
+[[ObjectPool Tests]]
+[[DataCollection Tests]]
+[[Component Tests]]
+: [[AbilityComponent Tests]]
+: [[Actor Tests]]
+: [[AIComponent Tests]]
+: [[BehaviorComponent Tests]]
+: [[ParticleSystemComponent Tests]]
+: [[PlayerInputComponent Tests]]
+: [[PhysicsComponent Tests]]
+: [[Unit Tests]]
+=== System Module Tests ===
+[[XMLImporter Tests]]
+[[DataManager Tests]]
+[[ComponentManager Tests]]
+[[InputManager Tests]]
+[[UIManager Tests]]
+[[AudioManager Tests]]
+=== Integration Tests ===
+[[XML to Data Tests]]
+[[Data to Component Tests]]
+[[Input to Component Tests]]
+[[Data to UI Tests]]
+[[Component to UI Tests]]
+[[Component to Audio Tests]]
+
