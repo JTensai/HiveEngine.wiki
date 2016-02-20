@@ -1,4 +1,4 @@
 # Control entity from a fixed overhead camera '''(R1.0)'''
 # WASD control scheme moves player as expected '''(R1.1)'''
 # Player can select UI items
-# Player can select in-game elements
+# Player can select/interact with in-game elements '''(R1.2)'''
