@@ -7,7 +7,7 @@ In testing the Hive engine we plan to use unit and regression testing as much as
 
 [[DataCollection Tests]]
 
-[[Map Tests]]
+[[Map Tests]] '''(R1.6)'''
 
 [[Quadtree Tests]]
 
@@ -15,9 +15,9 @@ In testing the Hive engine we plan to use unit and regression testing as much as
 
 : [[AbilityComponent Tests]]
 : [[Actor Tests]]
-: [[AIComponent Tests]]
+: [[AIComponent Tests]] '''(R0.2)'''
 : [[BehaviorComponent Tests]]
-: [[ParticleSystemComponent Tests]]
+: [[ParticleSystemComponent Tests]] '''(R0.1)'''
 : [[PlayerInputComponent Tests]]
 : [[PhysicsComponent Tests]]
 : [[Unit Tests]]
@@ -28,7 +28,7 @@ In testing the Hive engine we plan to use unit and regression testing as much as
 
 [[ComponentManager Tests]]
 
-[[InputManager Tests]]
+[[InputManager Tests]] '''(R0.4)'''
 
 [[UIManager Tests]]
 
