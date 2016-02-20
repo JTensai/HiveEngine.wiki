@@ -30,11 +30,11 @@ In testing the Hive engine we plan to use unit and regression testing as much as
 
 [[InputManager Tests]] '''(R0.4)'''
 
-[[UIManager Tests]]
+[[UIManager Tests]] '''(R0.3)'''
 
 [[AudioManager Tests]]
 
-[[MapManager Tests]]
+[[MapManager Tests]]  '''(R1.6)'''
 
 === Integration Tests ===
 [[XML to Data Tests]]
