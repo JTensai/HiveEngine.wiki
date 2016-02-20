@@ -1,0 +1,6 @@
+# requesting a new object finds an unused slot, marks it as used, and returns the pointer to that slot.
+# correctly expand in size when too many values are added without changing existing data.
+# gracefully handles invalid indexes and throws an appropriate exception.
+# iterator skips objects marked as not in use.
+# iterator hits all active objects.
+# count returns the correct number of active objects in the pool.
