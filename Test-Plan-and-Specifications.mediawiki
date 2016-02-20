@@ -40,8 +40,6 @@ In testing the Hive engine we plan to use unit and regression testing as much as
 
 [[Data to Component Tests]]
 
-[[Input to Component Tests]]
-
 [[Data to UI Tests]]
 
 [[Component to UI Element Tests]]
