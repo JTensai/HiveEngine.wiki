@@ -1,0 +1,4 @@
+# UI element is able to successfully pull data from a component that it has been assigned to watch
+# If the given component is invalid will throw an exception to the UI Manager
+# Based on the information retrieved from the component, UI Element will update itself accordingly
+# Able to correctly draw to the screen
